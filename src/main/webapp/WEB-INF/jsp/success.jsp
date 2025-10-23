@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Success Page</title>
+</head>
+<body>
+   <h2>
+      Welcome ${username}, <br>
+      Your Login is successful!
+   </h2>
+</body>
+</html>
